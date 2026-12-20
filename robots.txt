@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khaternaser5-sys.github.io/matjar/sitemap.xml
