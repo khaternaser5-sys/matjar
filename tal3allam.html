@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أتعلم وألعب — أوراق عمل تعليمية للأطفال ٣-٦ سنوات | ٤٨ صفحة جاهزة للطباعة</title>
+<meta name="description" content="٤٨ صفحة أوراق عمل عربية للأطفال من ٣ إلى ٦ سنوات: الحروف، الأرقام من ١ إلى ٢٠، الأشكال، القص، التوصيل، المتاهات، والتلوين بالحرف. جاهزة للطباعة بمقاس A4. ٩٩ ج.م">
+<meta property="og:title" content="أتعلم وألعب — ٤٨ صفحة أوراق عمل للأطفال">
+<meta property="og:description" content="حروف، أرقام، أشكال، قص، متاهات وتلوين — جاهزة للطباعة في البيت. ٩٩ ج.م">
+<meta property="og:image" content="tal3-cover.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;700;900&family=Noto+Naskh+Arabic:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#17201f; --teal:#0d5c5c; --teal-d:#083f3f; --mint:#e6f2ef;
+    --cream:#faf7f0; --card:#ffffff; --line:#e3ded2; --gold:#e0902e; --gold-d:#c2761b;
+    --radius:20px; --shadow:0 10px 30px rgba(13,92,92,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--cream); color:var(--ink);
+    font-family:"Noto Kufi Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+    line-height:1.85; -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%; display:block}
+  a{color:inherit; text-decoration:none}
+  .wrap{width:min(1120px,92vw); margin:0 auto}
+  h1,h2,h3{margin:0; line-height:1.45; letter-spacing:0}
+  h1{font-weight:900; font-size:clamp(1.75rem,4.2vw,3rem)}
+  h2{font-weight:900; font-size:clamp(1.35rem,2.8vw,2rem)}
+  h3{font-weight:700; font-size:1.05rem}
+  p{margin:0}
+  .eyebrow{color:var(--teal); font-weight:700; font-size:.9rem; letter-spacing:.02em}
+
+  /* ---------- nav ---------- */
+  header{position:sticky; top:0; z-index:50; background:rgba(250,247,240,.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--line)}
+  .nav{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 0}
+  .brand{display:flex; align-items:center; gap:10px; font-weight:900; font-size:1.1rem; color:var(--teal-d)}
+  .logo{width:38px; height:38px; border-radius:12px; background:var(--teal); color:#fff; display:grid; place-items:center; font-size:1.1rem; font-weight:900}
+  .nav .btn{padding:10px 20px; font-size:.95rem}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    padding:15px 34px; border-radius:999px; font-weight:700; font-size:1.05rem;
+    border:2px solid transparent; cursor:pointer; transition:.2s; font-family:inherit;
+  }
+  .btn-primary{background:var(--gold); color:#231a09; box-shadow:0 8px 22px rgba(224,144,46,.35)}
+  .btn-primary:hover{background:var(--gold-d); color:#fff; transform:translateY(-1px)}
+  .btn-ghost{background:transparent; color:var(--teal-d); border-color:var(--teal)}
+  .btn-ghost:hover{background:var(--mint)}
+  .btn-wa{background:#25d366; color:#04300f}
+  .btn-wa:hover{background:#1eb958}
+
+  /* ---------- hero ---------- */
+  .hero{padding:44px 0 30px}
+  .hero-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:44px; align-items:center}
+  .hero h1 span{color:var(--teal)}
+  .lead{font-size:1.08rem; color:#44504e; margin-top:16px; max-width:34ch}
+  .price-row{display:flex; align-items:baseline; gap:12px; margin-top:24px; flex-wrap:wrap}
+  .price{font-size:2.6rem; font-weight:900; color:var(--teal-d); line-height:1}
+  .price small{font-size:1.05rem; font-weight:700; color:var(--teal)}
+  .price-note{background:var(--mint); color:var(--teal-d); border-radius:999px; padding:6px 14px; font-size:.85rem; font-weight:700}
+  .cta-row{display:flex; gap:12px; margin-top:26px; flex-wrap:wrap}
+  .trust{display:flex; gap:18px; margin-top:22px; flex-wrap:wrap; color:#4c5856; font-size:.88rem}
+  .trust span{display:flex; align-items:center; gap:6px}
+  .dot{width:7px; height:7px; border-radius:50%; background:var(--gold)}
+
+  .hero-art{position:relative}
+  .hero-art .sheet{
+    border-radius:16px; overflow:hidden; box-shadow:0 24px 50px rgba(13,92,92,.20);
+    border:1px solid var(--line); background:#fff; transform:rotate(-1.2deg);
+  }
+  .hero-art .back{
+    position:absolute; inset:16px -14px -16px 14px; border-radius:16px;
+    background:var(--teal); opacity:.10; z-index:-1;
+  }
+  .badge{
+    position:absolute; left:-14px; bottom:26px; background:var(--teal); color:#fff;
+    border-radius:14px; padding:10px 16px; font-size:.85rem; font-weight:700; box-shadow:var(--shadow);
+  }
+
+  /* ---------- sections ---------- */
+  section{padding:52px 0}
+  .sec-head{max-width:52ch; margin-bottom:30px}
+  .sec-head p{color:#4c5856; margin-top:10px}
+
+  /* gallery */
+  .gallery{display:grid; grid-template-columns:repeat(5,1fr); gap:14px}
+  .gallery figure{margin:0; border-radius:14px; overflow:hidden; background:#fff; border:1px solid var(--line); box-shadow:0 6px 18px rgba(13,92,92,.08); cursor:zoom-in; transition:.2s}
+  .gallery figure:hover{transform:translateY(-4px); box-shadow:0 14px 28px rgba(13,92,92,.16)}
+  .gallery figcaption{font-size:.72rem; text-align:center; padding:8px 4px; color:var(--teal-d); font-weight:700; border-top:1px solid var(--line)}
+
+  /* contents */
+  .grid-4{display:grid; grid-template-columns:repeat(4,1fr); gap:16px}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:22px 20px; box-shadow:0 4px 14px rgba(13,92,92,.05)}
+  .card .ico{width:44px; height:44px; border-radius:12px; background:var(--mint); color:var(--teal-d); display:grid; place-items:center; font-weight:900; margin-bottom:12px}
+  .card h3{margin-bottom:6px; color:var(--teal-d)}
+  .card p{font-size:.9rem; color:#4c5856}
+
+  /* specs strip */
+  .strip{background:var(--teal); color:#fff; border-radius:26px; padding:34px 30px; display:grid; grid-template-columns:repeat(4,1fr); gap:24px; text-align:center}
+  .strip b{display:block; font-size:1.7rem; font-weight:900; line-height:1.2}
+  .strip span{font-size:.85rem; opacity:.85}
+
+  /* steps */
+  .steps{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; counter-reset:s}
+  .step{background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:24px 22px; position:relative}
+  .step::before{counter-increment:s; content:counter(s); position:absolute; top:-16px; inset-inline-start:22px;
+    width:34px; height:34px; border-radius:50%; background:var(--gold); color:#231a09; font-weight:900; display:grid; place-items:center; font-size:1rem}
+  .step h3{margin-top:8px; color:var(--teal-d)}
+  .step p{font-size:.9rem; color:#4c5856}
+
+  /* order form */
+  .order{background:#fff; border:1px solid var(--line); border-radius:26px; box-shadow:var(--shadow); overflow:hidden; display:grid; grid-template-columns:1fr 1.15fr}
+  .order-side{background:var(--teal); color:#fff; padding:38px 32px; display:flex; flex-direction:column; justify-content:center; gap:14px}
+  .order-side h2{color:#fff}
+  .order-side ul{margin:0; padding-inline-start:0; list-style:none; display:grid; gap:10px; font-size:.92rem}
+  .order-side li{display:flex; gap:8px; align-items:flex-start; opacity:.95}
+  .order-side li::before{content:"✓"; color:#ffd28a; font-weight:900}
+  .order-side .mini{margin-top:auto; font-size:.8rem; opacity:.8}
+  form{padding:34px 32px}
+  .field{margin-bottom:16px}
+  label{display:block; font-size:.9rem; font-weight:700; margin-bottom:6px; color:var(--teal-d)}
+  label .req{color:#c0392b}
+  input,textarea{
+    width:100%; padding:13px 14px; border:1.5px solid var(--line); border-radius:12px;
+    font-family:inherit; font-size:.95rem; background:#fdfcf8; color:var(--ink); transition:.15s;
+  }
+  input:focus,textarea:focus{outline:none; border-color:var(--teal); background:#fff; box-shadow:0 0 0 3px rgba(13,92,92,.10)}
+  textarea{min-height:88px; resize:vertical}
+  .two{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  .hint{font-size:.78rem; color:#7a8583; margin-top:5px}
+  .form-msg{margin-top:12px; font-size:.9rem; font-weight:700; display:none}
+  .form-msg.ok{display:block; color:#1c7a3e}
+  .form-msg.err{display:block; color:#b03a2e}
+  .or{display:flex; align-items:center; gap:12px; margin:18px 0; color:#8a9492; font-size:.82rem}
+  .or::before,.or::after{content:""; height:1px; background:var(--line); flex:1}
+
+  /* faq */
+  details{background:#fff; border:1px solid var(--line); border-radius:14px; padding:16px 20px; margin-bottom:10px}
+  summary{cursor:pointer; font-weight:700; color:var(--teal-d); list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+"; float:left; color:var(--gold); font-weight:900}
+  details[open] summary::after{content:"−"}
+  details p{margin-top:10px; font-size:.92rem; color:#4c5856}
+
+  footer{background:var(--teal-d); color:#dbe9e6; padding:34px 0; margin-top:20px}
+  .foot{display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap; align-items:center; font-size:.88rem}
+  .foot a{color:#ffd28a}
+
+  /* lightbox */
+  .lb{position:fixed; inset:0; background:rgba(10,30,30,.86); display:none; place-items:center; z-index:99; padding:24px; cursor:zoom-out}
+  .lb.on{display:grid}
+  .lb img{max-height:90vh; width:auto; border-radius:10px; box-shadow:0 20px 60px rgba(0,0,0,.5)}
+
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr; gap:30px}
+    .hero-art{order:-1; max-width:420px; margin:0 auto}
+    .grid-4{grid-template-columns:1fr 1fr}
+    .strip{grid-template-columns:1fr 1fr; gap:18px}
+    .steps{grid-template-columns:1fr}
+    .order{grid-template-columns:1fr}
+    .gallery{grid-template-columns:repeat(3,1fr)}
+    .gallery figure:nth-child(n+4){display:none}
+  }
+  @media (max-width:560px){
+    .badge{left:8px; bottom:10px; font-size:.72rem; padding:7px 11px}
+    .hero-art{max-width:100%}
+    .two{grid-template-columns:1fr}
+    .nav .btn{padding:9px 16px; font-size:.85rem}
+    .cta-row .btn{width:100%}
+    .gallery{grid-template-columns:1fr 1fr}
+    .gallery figure:nth-child(n+3){display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand"><span class="logo">أ</span> أتعلم وألعب</div>
+    <a href="#order" class="btn btn-primary">اطلب النسخة — ٩٩ ج.م</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">أوراق عمل تعليمية · من ٣ إلى ٦ سنوات</p>
+      <h1 style="margin-top:10px">٤٨ صفحة تخلّي طفلك <span>يتعلم الحروف والأرقام</span> وهو مستمتع</h1>
+      <p class="lead">ملف PDF جاهز للطباعة في البيت: تتبّع الحروف، الأرقام من ١ إلى ٢٠، أشكال، قص وتوصيل، متاهات، وتلوين بالحرف — بتصميم أبيض وأسود يوفّر الحبر.</p>
+
+      <div class="price-row">
+        <div class="price">٩٩ <small>ج.م</small></div>
+        <span class="price-note">دفعة واحدة · الملف ليك للأبد</span>
+      </div>
+
+      <div class="cta-row">
+        <a href="#order" class="btn btn-primary">اطلب النسخة الآن</a>
+        <a href="#preview" class="btn btn-ghost">شوف الصفحات</a>
+      </div>
+
+      <div class="trust">
+        <span><i class="dot"></i> يوصلك على واتساب أو الإيميل</span>
+        <span><i class="dot"></i> مقاس A4 جاهز للطباعة</span>
+        <span><i class="dot"></i> ٤٨ صفحة كاملة</span>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="back"></div>
+      <div class="sheet"><img src="tal3-cover.png" alt="غلاف أوراق عمل أتعلم وألعب"></div>
+      <div class="badge">٤٨ صفحة · ٨ أنشطة مختلفة</div>
+    </div>
+  </div>
+</section>
+
+<section id="preview">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>لمحة من داخل الملف</h2>
+      <p>كل صفحة مصممة لوحدها: نشاط واحد واضح، مساحة كبيرة للطفل، وتعليمات بالعربي لولي الأمر.</p>
+    </div>
+    <div class="gallery">
+      <figure><img src="tal3-cover.png" alt="صفحة الغلاف"><figcaption>الغلاف</figcaption></figure>
+      <figure><img src="tal3-letter.png" alt="صفحة حرف الباء"><figcaption>الحروف</figcaption></figure>
+      <figure><img src="tal3-numbers.png" alt="صفحة الأرقام"><figcaption>الأرقام</figcaption></figure>
+      <figure><img src="tal3-cutting.png" alt="صفحة القص"><figcaption>القص</figcaption></figure>
+      <figure><img src="tal3-maze.png" alt="صفحة المتاهة"><figcaption>المتاهات</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>إيه اللي جوه الملف؟</h2>
+      <p>٤٨ صفحة مقسّمة بالترتيب من الأسهل للأصعب، عشان الطفل يمشي خطوة خطوة.</p>
+    </div>
+    <div class="grid-4">
+      <div class="card"><div class="ico">٢٨</div><h3>الحروف العربية</h3><p>صفحة لكل حرف: تتبّع الحرف، اتجاه الكتابة، صورة تبدأ بالحرف، ومساحة للكتابة.</p></div>
+      <div class="card"><div class="ico">٢٠</div><h3>الأرقام من ١ إلى ٢٠</h3><p>عدّ، تتبّع، وكتابة — مع نجوم للعدّ ولوّن العدد الصحيح.</p></div>
+      <div class="card"><div class="ico">◆</div><h3>الأشكال الهندسية</h3><p>دائرة، مربع، مثلث، مستطيل، نجمة، وقلب — تتبّع وتلوين.</p></div>
+      <div class="card"><div class="ico">✂</div><h3>أنشطة القص</h3><p>قص على الخطوط المنقطة لتقوية عضلات اليد قبل الكتابة.</p></div>
+      <div class="card"><div class="ico">↔</div><h3>التوصيل</h3><p>حرف بصورة، ورقم بعدد — توصيل بخطوط لتثبيت الحروف والأرقام.</p></div>
+      <div class="card"><div class="ico">▦</div><h3>المتاهات</h3><p>ثلاث متاهات متدرجة الصعوبة لتنمية التركيز وحل المشكلات.</p></div>
+      <div class="card"><div class="ico">✎</div><h3>التلوين بالحرف</h3><p>لوّن المربعات اللي فيها الحرف الصح — تمييز الحروف باللعب.</p></div>
+      <div class="card"><div class="ico">★</div><h3>شهادة إنجاز</h3><p>شهادة في آخر الملف تتكتب باسم الطفل لما يخلص الكتاب.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="strip">
+      <div><b>٤٨</b><span>صفحة كاملة</span></div>
+      <div><b>A4</b><span>مقاس الطباعة</span></div>
+      <div><b>أبيض وأسود</b><span>توفير في الحبر</span></div>
+      <div><b>٣ – ٦</b><span>سنوات</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>إزاي يوصلك الملف؟</h2>
+      <p>ثلاث خطوات بس، والملف على إيميلك أو على واتساب.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>املأ الطلب</h3><p>اكتب اسمك ورقم واتساب، واسم الطفل وسنه لو حابب.</p></div>
+      <div class="step"><h3>أكّد على واتساب</h3><p>هنبعتلك رسالة تأكيد وطريقة الدفع.</p></div>
+      <div class="step"><h3>استلم الملف</h3><p>بعد الدفع يوصلك ملف PDF كامل + دليل ولي الأمر، تطبعه في أي مكتبة أو في البيت.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="order" style="padding-top:0">
+  <div class="wrap">
+    <div class="order">
+      <div class="order-side">
+        <h2>اطلب نسختك</h2>
+        <p style="opacity:.9; font-size:.95rem">املأ البيانات وهنكلّمك على واتساب في أسرع وقت.</p>
+        <ul>
+          <li>٤٨ صفحة PDF — ٩٩ ج.م فقط</li>
+          <li>ملف واحد يطبع أكثر من مرة</li>
+          <li>دليل ولي الأمر داخل الملف</li>
+          <li>دعم على واتساب لو حصلت مشكلة في الطباعة</li>
+        </ul>
+        <p class="mini">الملف للاستخدام المنزلي.</p>
+      </div>
+
+      <form id="orderForm" action="https://formsubmit.co/khaterahmed3126@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="طلب جديد — أوراق عمل أتعلم وألعب (٩٩ ج.م)">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" id="nextField" value="thanks.html">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="المنتج" value="أوراق عمل أتعلم وألعب — ٤٨ صفحة — ٩٩ ج.م">
+
+        <div class="two">
+          <div class="field">
+            <label for="name">اسمك <span class="req">*</span></label>
+            <input id="name" name="الاسم" type="text" required placeholder="مثال: سارة أحمد">
+          </div>
+          <div class="field">
+            <label for="phone">رقم الواتساب <span class="req">*</span></label>
+            <input id="phone" name="واتساب" type="tel" required placeholder="01xxxxxxxxx" inputmode="tel">
+          </div>
+        </div>
+
+        <div class="two">
+          <div class="field">
+            <label for="child">اسم الطفل</label>
+            <input id="child" name="اسم الطفل" type="text" placeholder="اختياري">
+          </div>
+          <div class="field">
+            <label for="age">سن الطفل</label>
+            <input id="age" name="سن الطفل" type="text" placeholder="مثال: ٤ سنوات">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="email">الإيميل (لو تحب يوصلك عليه)</label>
+          <input id="email" name="email" type="email" placeholder="name@example.com">
+          <p class="hint">لو سيبته فاضي هيتابع معاك على واتساب.</p>
+        </div>
+
+        <div class="field">
+          <label for="notes">ملاحظات</label>
+          <textarea id="notes" name="ملاحظات" placeholder="أي حاجة تحب تضيفها"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%">أرسل الطلب</button>
+        <p class="form-msg" id="msg"></p>
+
+        <div class="or">أو</div>
+        <a id="waLink" class="btn btn-wa" style="width:100%" href="https://wa.me/201012019421" target="_blank" rel="noopener">اطلب على واتساب مباشرة</a>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2>أسئلة متكررة</h2></div>
+    <details><summary>الملف مطبوع ولا PDF؟</summary><p>الملف PDF بتطبعه بنفسك في البيت أو في أي مكتبة. مقاسه A4 وبهامش أمان، فمش هيتقطع منه حاجة عند الطباعة.</p></details>
+    <details><summary>الطباعة ملوّنة ولا أبيض وأسود؟</summary><p>كل الصفحات أبيض وأسود عشان تطبعها بأقل تكلفة. الأنشطة مبنية على التلوين بالقلم الرصاص أو الألوان، فالورق العادي شغال تمام.</p></details>
+    <details><summary>الملف بيطبع أكتر من مرة؟</summary><p>أيوه. الملف ليك، وتقدر تطبعه لكل أولادك أو تطبع صفحة تاني لو الطفل غلط فيها.</p></details>
+    <details><summary>بيدفع إزاي؟</summary><p>بعد ما تبعت الطلب، بنكلمك على واتساب ونبعتلك طريقة الدفع المتاحة، وبعد التأكيد يوصلك الملف.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong>أتعلم وألعب</strong> — أوراق عمل تعليمية للأطفال من ٣ إلى ٦ سنوات.</div>
+    <div>للتواصل: <a href="https://wa.me/201012019421" target="_blank" rel="noopener">واتساب</a> · <a href="mailto:khaterahmed3126@gmail.com">khaterahmed3126@gmail.com</a></div>
+  </div>
+</footer>
+
+<div class="lb" id="lb"><img alt=""></div>
+
+<script>
+  // lightbox
+  var lb = document.getElementById('lb');
+  document.querySelectorAll('.gallery img').forEach(function(img){
+    img.addEventListener('click', function(){ lb.querySelector('img').src = img.src; lb.classList.add('on'); });
+  });
+  lb.addEventListener('click', function(){ lb.classList.remove('on'); });
+
+  // order form -> formsubmit ajax, then thanks page
+  var form = document.getElementById('orderForm');
+  var msg = document.getElementById('msg');
+  var waLink = document.getElementById('waLink');
+
+  function waText(){
+    var g = function(id){ return (document.getElementById(id).value || '').trim(); };
+    var lines = ['مرحبًا، عايز أطلب أوراق عمل «أتعلم وألعب» — ٤٨ صفحة بـ ٩٩ ج.م.'];
+    if (g('name')) lines.push('الاسم: ' + g('name'));
+    if (g('child')) lines.push('اسم الطفل: ' + g('child'));
+    if (g('age')) lines.push('السن: ' + g('age'));
+    if (g('email')) lines.push('الإيميل: ' + g('email'));
+    if (g('notes')) lines.push('ملاحظات: ' + g('notes'));
+    return lines.join('\n');
+  }
+  function refreshWa(){
+    waLink.href = 'https://wa.me/201012019421?text=' + encodeURIComponent(waText());
+  }
+  ['name','phone','child','age','email','notes'].forEach(function(id){
+    var el = document.getElementById(id);
+    if (el) el.addEventListener('input', refreshWa);
+  });
+  refreshWa();
+
+  form.addEventListener('submit', function(e){
+    // send the visitor to thanks.html after FormSubmit accepts the order
+    var base = location.href.replace(/[^/]*$/, '');
+    document.getElementById('nextField').value = base + 'thanks.html';
+    var btn = form.querySelector('button[type=submit]');
+    btn.textContent = 'جاري الإرسال...';
+    setTimeout(function(){ btn.disabled = true; }, 60);
+  });
+</script>
+</body>
+</html>
