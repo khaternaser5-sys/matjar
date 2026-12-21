@@ -39,6 +39,7 @@
   </div>
 </header>
 
+
 <main>
 <div class="wrap breadcrumb"><a href="index.html">الرئيسية</a> / كتاب التلوين</div>
 <div class="hero">
@@ -54,7 +55,7 @@
   </div>
   <div class="cta">
     <a class="btn" href="https://wa.me/201012019421" target="_blank" rel="noopener">اطلبه على واتساب — 01012019421</a>
-    <a class="btn ghost" href="#order">أو سجّل الطلب هنا</a>
+    <div><a class="txtlink" href="#order">أو سجّل الطلب هنا</a></div>
   </div>
 </div>
 
@@ -112,27 +113,21 @@
       <label>سن الطفل
         <input id="age" name="السن" inputmode="numeric" placeholder="مثال: 5">
       </label>
-      <label>لينك صور الطفل (اختياري)
-        <input id="link" name="لينك الصور" placeholder="لينك درايف أو إنستجرام">
-      </label>
-      <label>ملاحظات
-        <input id="note" name="ملاحظات" placeholder="مثال: يحب القطط، وعايز الكتاب أزرق">
-      </label>
-      <label>رقم واتساب العميل (مهم — عليه التسليم)
+      <label>رقم واتساب العميل (عليه التسليم)
         <input id="phone" name="رقم واتساب العميل" inputmode="tel" required placeholder="مثال: 01012345678">
       </label>
       <label>إيميل العميل (اختياري)
         <input id="email" name="email" type="email" placeholder="name@example.com">
       </label>
-      <button class="btn" type="submit">١. ابعت الطلب (يتسجل عندنا)</button>
-      <p class="hint">الطلب مايتسجلش غير لما تدوس الزرار ده. هتشوف رسالة تأكيد على الشاشة.</p>
+      <label>لينك صور الطفل (اختياري)
+        <input id="link" name="لينك الصور" placeholder="لينك درايف أو إنستجرام">
+      </label>
+      <label>ملاحظات (اختياري)
+        <input id="note" name="ملاحظات" placeholder="مثال: يحب القطط، وعايز الكتاب أزرق">
+      </label>
+      <button class="btn" type="submit">ابعت الطلب</button>
+      <a class="walink" href="https://wa.me/201012019421" target="_blank" rel="noopener">أو كلمنا على واتساب: 01012019421</a>
     </form>
-    <div class="alt">
-      <p><strong>٢. أو ابعت نفس البيانات على واتساب:</strong></p>
-      <div class="cta">
-        <a class="btn ghost" href="https://wa.me/201012019421" target="_blank" rel="noopener">افتح واتساب — 01012019421</a>
-        <button class="btn ghost" type="button" onclick="copyOrder()">انسخ الطلب</button>
-      </div>
       <p class="hint">الرقم: <strong>01012019421</strong> (فودافون كاش / إنستاباي / واتساب). لو معندكش لينك صور، ابعتها في نفس محادثة الواتساب.</p>
     </div>
   </div>
