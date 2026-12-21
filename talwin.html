@@ -98,22 +98,34 @@
   <div class="wrap">
     <h2>بيانات الطلب</h2>
     <p class="sub">كل اللي محتاجينه عشان نجهز الكتاب.</p>
-    <form class="order" onsubmit="return sendOrder(event)">
+    <form class="order" action="https://formsubmit.co/khaterahmed3126@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="طلب كتاب تلوين جديد — دكان">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://khaternaser5-sys.github.io/matjar/thanks.html">
       <label>اسم الطفل
-        <input id="kid" required placeholder="مثال: يوسف">
+        <input id="kid" name="اسم الطفل" required placeholder="مثال: يوسف">
       </label>
       <label>سن الطفل
-        <input id="age" inputmode="numeric" placeholder="مثال: 5">
+        <input id="age" name="السن" inputmode="numeric" placeholder="مثال: 5">
       </label>
       <label>لينك صور الطفل (اختياري)
-        <input id="link" placeholder="لينك درايف أو إنستجرام">
+        <input id="link" name="لينك الصور" placeholder="لينك درايف أو إنستجرام">
       </label>
       <label>ملاحظات
-        <input id="note" placeholder="مثال: يحب القطط، وعايز الكتاب أزرق">
+        <input id="note" name="ملاحظات" placeholder="مثال: يحب القطط، وعايز الكتاب أزرق">
       </label>
-      <button class="btn" type="submit">اطلب على واتساب</button>
-      <p class="hint">لو معندكش لينك، ابعث الصور في نفس محادثة الواتساب بعد ما تفتح.</p>
+      <button class="btn" type="submit">١. ابعت الطلب (يتسجل عندنا)</button>
+      <p class="hint">الطلب مايتسجلش غير لما تدوس الزرار ده. هتشوف رسالة تأكيد على الشاشة.</p>
     </form>
+    <div class="alt">
+      <p><strong>٢. أو ابعت نفس البيانات على واتساب:</strong></p>
+      <div class="cta">
+        <a class="btn ghost" href="https://wa.me/201012019421" target="_blank" rel="noopener">افتح واتساب — 01012019421</a>
+        <button class="btn ghost" type="button" onclick="copyOrder()">انسخ الطلب</button>
+      </div>
+      <p class="hint">الرقم: <strong>01012019421</strong> (فودافون كاش / إنستاباي / واتساب). لو معندكش لينك صور، ابعتها في نفس محادثة الواتساب.</p>
+    </div>
   </div>
 </section>
 
@@ -162,6 +174,22 @@ function sendOrder(e){
   lines.push('السعر: 149 جنيه');
   window.open('https://wa.me/201012019421?text='+encodeURIComponent(lines.join('\n')),'_blank');
   return false;
+}
+function copyOrder(){
+  var kid=(document.getElementById('kid').value||'').trim();
+  var age=(document.getElementById('age').value||'').trim();
+  var link=(document.getElementById('link').value||'').trim();
+  var note=(document.getElementById('note').value||'').trim();
+  var lines=['السلام عليكم، عايز كتاب تلوين باسم طفلي.','اسم الطفل: '+kid];
+  if(age) lines.push('السن: '+age);
+  if(link) lines.push('لينك الصور: '+link);
+  if(note) lines.push('ملاحظات: '+note);
+  lines.push('السعر: 149 جنيه');
+  var t=lines.join('
+');
+  if(navigator.clipboard){navigator.clipboard.writeText(t);}
+  else{var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();}
+  alert('الطلب اتنسخ — الصقه في واتساب على 01012019421');
 }
 </script>
 <footer>
