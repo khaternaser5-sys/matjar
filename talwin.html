@@ -9,6 +9,7 @@
 <style>
 *{margin:0;box-sizing:border-box}
 img{max-width:100%}
+html{scroll-behavior:smooth}
 html,body{width:390px;max-width:390px;overflow-x:hidden;background:#fff;font-family:"Cairo",sans-serif;color:#16324A}
 .top{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;background:#fff;border-bottom:1px solid #EDF2F5}
 .brand{font-weight:900;font-size:17px;color:#0F7A63}
@@ -22,7 +23,7 @@ h1{font-size:29px;font-weight:900;line-height:1.25;margin-bottom:10px}
 .price{font-size:38px;font-weight:900;color:#16324A}
 .price s{font-size:20px;color:#93A7B2;font-weight:700;margin-inline-start:8px}
 .offer{background:#0F7A63;color:#fff;border-radius:14px;padding:13px 16px;font-size:15px;font-weight:800;margin:14px 0 18px;line-height:1.5}
-.btn{display:block;width:100%;background:#FF7A1A;color:#1A0E00;border-radius:16px;padding:19px;font-size:19px;font-weight:900;text-align:center;text-decoration:none;border:0}
+.btn{display:block;width:100%;background:#FF7A1A;color:#1A0E00;border-radius:16px;padding:19px;font-size:19px;font-weight:900;text-align:center;text-decoration:none;border:0;font-family:inherit;cursor:pointer}
 .small{font-size:13px;color:#5B7480;margin-top:12px}
 /* SECTIONS */
 section{padding:30px 20px}
@@ -47,25 +48,30 @@ h2{font-size:21px;font-weight:900;margin-bottom:16px}
 .field input::placeholder{color:#5F7C75}
 .field .v{font-size:17px;color:#fff}
 .field .v.ph{color:#5F7C75}
+.err{color:#FFB4A2;font-size:13.5px;font-weight:700;min-height:18px;margin:2px 0 10px}
 /* PAY */
 .pay{background:#F7FAF9;text-align:center}
 .phone{font-size:24px;font-weight:900;color:#0F7A63;margin:8px 0 6px;letter-spacing:1px}
+.pcard{background:#fff;border:1px solid #E4EDF1;border-radius:16px;padding:16px;text-align:right;margin-top:12px}
+.pcard h3{font-size:16px;font-weight:900;margin-bottom:6px}
+.pcard p{font-size:14px;color:#5B7480;line-height:1.8}
+.pcard strong{direction:ltr;display:inline-block;color:#16324A}
 .faq{display:flex;flex-direction:column;gap:10px}
 .q{background:#fff;border:1px solid #E4EDF1;border-radius:14px;padding:14px 16px;font-size:15px;font-weight:800}
 .a{font-size:14px;color:#5B7480;font-weight:600;padding:0 6px 4px}
 footer{background:#0B1F1A;color:#8FB3AA;font-size:13px;text-align:center;padding:22px 18px;line-height:1.7}
 </style></head><body>
-<div class="top"><div class="brand">دكان</div><a href="#">الرئيسية</a></div>
+<div class="top"><div class="brand">دكان</div><a href="https://khaternaser5-sys.github.io/matjar/">الرئيسية</a></div>
 
 <div class="hero">
   <div class="badge">جاهز في نفس اليوم</div>
-  <img class="cover" src="cover.jpg">
+  <img class="cover" src="cover.jpg" alt="غلاف كتاب التلوين">
   <h1>كتاب تلوين باسم طفلك</h1>
   <div class="lead">اسمه على الغلاف، وصورته جوه الكتاب، و٢٠ صفحة A4 جاهزة للطبع في البيت.</div>
   <div class="price">١٤٩ <span style="font-size:20px">جنيه</span><s>١٩٩</s></div>
   <div class="offer">عرض الإطلاق: أول ١٠ أوردر بـ٩٩ جنيه</div>
-  <div style="background:#0F7A63;color:#fff;border-radius:14px;padding:14px 16px;margin:14px auto 6px;max-width:520px;font-size:15px;font-weight:800;line-height:1.8">معه أوراق العمل «أتعلم وألعب»: الاتنين مع بعض بـ٢٢٩ جنيه <s style="color:#A9D8CB">٢٤٨</s><br><a href="https://wa.me/201012019421" style="color:#E2B258;text-decoration:underline;font-weight:900">اطلب الباكدج على واتساب</a></div>
-  <a class="btn" href="https://wa.me/201012019421" rel="noopener">اطلبه دلوقتي</a>
+  <div style="background:#0F7A63;color:#fff;border-radius:14px;padding:14px 16px;margin:14px auto 6px;max-width:520px;font-size:15px;font-weight:800;line-height:1.8">معه أوراق العمل «أتعلم وألعب»: الاتنين مع بعض بـ٢٢٩ جنيه <s style="color:#A9D8CB">٢٤٨</s><br><a href="#order" style="color:#E2B258;text-decoration:underline;font-weight:900">اطلب الباكدج من هنا</a></div>
+  <a class="btn" href="#order">اطلبه دلوقتي</a>
   <div class="small">دفع فودافون كاش أو إنستاباي · تسليم على واتساب</div>
 </div>
 
@@ -85,67 +91,51 @@ footer{background:#0B1F1A;color:#8FB3AA;font-size:13px;text-align:center;padding
 <section>
   <h2>صفحات من الكتاب</h2>
   <div class="shots">
-    <img src="page-a.jpg">
-    <img src="page-b.jpg">
+    <img src="page-a.jpg" alt="صفحة تلوين">
+    <img src="page-b.jpg" alt="صفحة أنشطة">
   </div>
 </section>
 
-<section class="alt">
+<div class="form" id="order">
+  <h2>اطلب في خطوة واحدة</h2>
+  <div class="fs">اكتب اسم الطفل ورقم واتساب، واضغط الزرار — الرسالة بتتجهز لوحدها.</div>
+  <div class="field"><div style="flex:1"><label>اسم الطفل بالعربي</label><input id="childName" type="text" autocomplete="off" placeholder="مثال: يوسف"></div></div>
+  <div class="field"><div style="flex:1"><label>رقم واتساب بتاعك</label><input id="custPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01012345678"></div></div>
+  <div class="err" id="formErr"></div>
+  <button class="btn" id="waBtn" type="button">اطلب على واتساب</button>
+  <div class="small" style="color:#8FB3AA;text-align:center">هتفتحلك محادثة واتساب فيها اسم الطفل جاهز — ابعت وخلاص.</div>
+</div>
+
+<section>
   <h2>إزاي تطلب</h2>
   <div class="steps">
-    <div class="step"><div class="num">١</div><p>اكتب اسم الطفل ورقمك</p></div>
-    <div class="step"><div class="num">٢</div><p>ابعت صورة الطفل على واتساب</p></div>
+    <div class="step"><div class="num">١</div><p>اكتب اسم الطفل ورقم واتساب فوق</p></div>
+    <div class="step"><div class="num">٢</div><p>اضغط زرار واتساب وابعت الرسالة الجاهزة</p></div>
     <div class="step"><div class="num">٣</div><p>حوّل السعر واستلم الكتاب</p></div>
   </div>
 </section>
-
-<div class="form">
-  <h2>بيانات الطلب</h2>
-  <div class="fs">املأ البيانات وهنجهزه ونبعته على واتساب</div>
-  <form action="https://formsubmit.co/khaterahmed3126@gmail.com" method="POST">
-  <input type="hidden" name="_subject" value="طلب كتاب تلوين جديد — دكان">
-  <input type="hidden" name="_captcha" value="false">
-  <input type="hidden" name="_next" value="https://khaternaser5-sys.github.io/matjar/thanks.html">
-  <div class="field"><div style="flex:1"><label>اسم الطفل</label><input name="اسم الطفل" required placeholder="مثال: يوسف"></div></div>
-  <div class="field"><div style="flex:1"><label>السن</label><input name="السن" inputmode="numeric" placeholder="مثال: 5"></div></div>
-  <div class="field"><div style="flex:1"><label>رقم واتساب</label><input name="رقم واتساب العميل" inputmode="tel" required placeholder="01012345678"></div></div>
-  <div class="field"><div style="flex:1"><label>لينك صور (اختياري)</label><input name="لينك الصور" placeholder="drive / instagram"></div></div>
-  <div class="field"><div style="flex:1"><label>ملاحظات (اختياري)</label><input name="ملاحظات" placeholder="أي تفاصيل تحب تضيفها"></div></div>
-  <button class="btn" type="submit" style="margin-top:6px">ابعت الطلب</button>
-  <div class="small" style="color:#8FB3AA;text-align:center">أو كلمنا على واتساب <a href="https://wa.me/201012019421" style="color:#8FB3AA">01012019421</a></div>
-  </form>
-</div>
 
 <section class="pay">
   <h2>الدفع</h2>
   <div style="font-size:15px;color:#5B7480">فودافون كاش أو إنستاباي على</div>
   <div class="phone">01012019421</div>
   <div style="font-size:14px;color:#5B7480">وبعد التحويل ابعت صورة التحويل على واتساب</div>
-</section>
 
-<section id="pay">
-  <div class="wrap">
-    <h2>الدفع</h2>
-    <p class="sub">اختار الطريقة اللي تريحك. بعد التحويل ابعت صورة التحويل ورقم العملية على واتساب 01012019421 مع اسمك.</p>
-    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin-top:18px">
-      <div style="background:#fff; border:1px solid #e6e2d8; border-radius:16px; padding:18px">
-        <h3 style="margin:0 0 8px; font-size:1.05rem">فودافون كاش</h3>
-        <p style="margin:0; line-height:1.9">حوّل على <strong style="direction:ltr; display:inline-block">01012019421</strong> من محفظتك، وبعدها ابعت صورة التحويل ورقم العملية على واتساب.</p>
-      </div>
-      <div style="background:#fff; border:1px solid #e6e2d8; border-radius:16px; padding:18px">
-        <h3 style="margin:0 0 8px; font-size:1.05rem">إنستاباي</h3>
-        <p style="margin:0; line-height:1.9">حوّل على <strong style="direction:ltr; display:inline-block">01012019421</strong> من تطبيق بنكك، وبعدها ابعت صورة التحويل ورقم العملية على واتساب.</p>
-      </div>
-      <div style="background:#fff; border:1px solid #e6e2d8; border-radius:16px; padding:18px">
-        <h3 style="margin:0 0 8px; font-size:1.05rem">تحويل بنكي (NBE)</h3>
-        <p style="margin:0; line-height:1.9">ابعتلنا رسالة على واتساب وهنبعتلك اسم صاحب الحساب ورقم الحساب، وبعد التحويل ابعت صورة الإيصال ورقم العملية.</p>
-      </div>
-      <div style="background:#fff; border:1px solid #e6e2d8; border-radius:16px; padding:18px">
-        <h3 style="margin:0 0 8px; font-size:1.05rem">كارت أو PayPal — للي برّه مصر</h3>
-        <p style="margin:0; line-height:1.9">%s</p>
-      </div>
-    </div>
-    <p class="mini" style="margin-top:14px">بعد ما تبعت الطلب من الفورم، هتلاقي نفس الطرق والخطوة الجاية في صفحة التأكيد، وهنكلّمك على واتساب لو محتاج حاجة.</p>
+  <div class="pcard">
+    <h3>فودافون كاش</h3>
+    <p>حوّل على <strong>01012019421</strong> من محفظتك، وبعدها ابعت صورة التحويل ورقم العملية على واتساب.</p>
+  </div>
+  <div class="pcard">
+    <h3>إنستاباي</h3>
+    <p>حوّل على <strong>01012019421</strong> من تطبيق بنكك، وبعدها ابعت صورة التحويل ورقم العملية على واتساب.</p>
+  </div>
+  <div class="pcard">
+    <h3>تحويل بنكي</h3>
+    <p>ابعتلنا رسالة على واتساب وهنبعتلك اسم صاحب الحساب ورقم الحساب، وبعد التحويل ابعت صورة الإيصال ورقم العملية.</p>
+  </div>
+  <div class="pcard">
+    <h3>كارت أو PayPal — للي برّه مصر</h3>
+    <p>كلّمنا على واتساب <strong>01012019421</strong> ونديك لينك دفع بالكارت أو PayPal.</p>
   </div>
 </section>
 
@@ -160,4 +150,33 @@ footer{background:#0B1F1A;color:#8FB3AA;font-size:13px;text-align:center;padding
 </section>
 
 <footer>دكان — أدوات رقمية جاهزة<br>01012019421</footer>
+
+<script>
+(function(){
+  var nameEl = document.getElementById('childName');
+  var phoneEl = document.getElementById('custPhone');
+  var btn = document.getElementById('waBtn');
+  var err = document.getElementById('formErr');
+
+  function buildLink(){
+    var name = (nameEl.value || '').trim();
+    var digits = (phoneEl.value || '').replace(/[^0-9]/g, '');
+    if(!name){ err.textContent = 'اكتب اسم الطفل الأول'; nameEl.focus(); return null; }
+    if(digits.length < 8){ err.textContent = 'اكتب رقم واتساب صحيح'; phoneEl.focus(); return null; }
+    err.textContent = '';
+    var msg = 'طلب كتاب تلوين باسم: ' + name + '\n' +
+              'رقم واتساب العميل: ' + digits + '\n' +
+              'عايز أطلب الكتاب (٢٠ صفحة PDF)';
+    return 'https://wa.me/201012019421?text=' + encodeURIComponent(msg);
+  }
+
+  btn.addEventListener('click', function(){
+    var link = buildLink();
+    if(link){ window.location.href = link; }
+  });
+  phoneEl.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); btn.click(); }
+  });
+})();
+</script>
 </body></html>
